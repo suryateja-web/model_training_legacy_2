@@ -1,0 +1,10 @@
+path: /home/ec2-user/model_training/yolo26_training_complete_setup/overfit5cls
+train: /home/ec2-user/model_training/yolo26_training_complete_setup/overfit5cls/train.txt
+val: /home/ec2-user/model_training/yolo26_training_complete_setup/overfit5cls/val.txt
+nc: 5
+names:
+- Player Health Bar
+- Remaining Players Count
+- Mini Map
+- Ranked Match
+- Finished Players Count
